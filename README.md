@@ -4,7 +4,7 @@ A tiny sandbox project for practicing your first GitHub pull request.
 
 ## What's here
 
-`mathutils.py` contains a couple of small helper fuctions used to
+`mathutils.py` contains a couple of small helper functions used to
 demonstrate a simple, safe first contribution: fixing a typo and adding
 a missing test.
 
